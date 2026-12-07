@@ -195,8 +195,11 @@ main label{color:var(--texto-claro)}
 table a{color:var(--azul)}
 .mensaje .meta{color:var(--suave)}
 .mensaje.propio{color:#fff}
-.resumen .tarjeta{background:rgba(16,36,61,.75);border-color:rgba(191,215,236,.18);backdrop-filter:blur(6px)}
-.resumen .tarjeta::after{background:rgba(44,110,168,.25)}
+.resumen .tarjeta{background:#fff;border-color:#fff;border-top:4px solid var(--azul);color:var(--texto);box-shadow:0 10px 30px rgba(3,10,20,.35)}
+.resumen .tarjeta::after{background:#E8EFF6}
+.resumen .cifra{color:var(--titulo-tarjeta)}
+.resumen .tarjeta h2,.resumen .tarjeta h3{color:var(--titulo-tarjeta)}
+.resumen .tarjeta a{color:var(--azul)}
 .expediente h3{color:var(--titulo-tarjeta)}
 .acceso::after{background:linear-gradient(180deg,#14304F,#0F2440)}
 main .linea-tiempo form .boton-link,main .docs .boton-link{color:var(--suave-claro)}
