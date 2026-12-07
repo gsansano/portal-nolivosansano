@@ -19,7 +19,7 @@
     "URL_BASE": "https://portal.nolivosansano.com.ar",
     "MAIL_REMITENTE": "Nolivo, Sansano & Asociados <portal@nolivosansano.com.ar>",
     "MAIL_PROVEEDOR": "resend",
-    "AVISOS_EMAIL": "",
+    "AVISOS_EMAIL": "estudio@nolivosansano.com",
     // Cloudflare Access protege /estudio (cuentas Microsoft 365 del estudio).
     "ACCESS_TEAM_DOMAIN": "",
     "ACCESS_AUD": ""
