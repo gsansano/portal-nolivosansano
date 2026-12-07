@@ -7,9 +7,9 @@
   "previews": {},
   // Archivos estáticos (CSS, logo, favicon). El resto lo atiende el Worker.
   "assets": { "directory": "./public" },
-  // Dominio propio: se activa al publicar.
-  // "routes": [{ "pattern": "portal.nolivosansano.com.ar", "custom_domain": true }],
+  "routes": [{ "pattern": "portal.nolivosansano.com.ar", "custom_domain": true }],
   "d1_databases": [
+    // Sin database_id: wrangler crea la base en el primer deploy.
     { "binding": "DB", "database_name": "portal", "migrations_dir": "migrations" }
   ],
   "r2_buckets": [

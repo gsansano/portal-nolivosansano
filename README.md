@@ -45,12 +45,13 @@ Prueba de punta a punta (con `npm run dev` corriendo; usa Playwright):
 node pruebas/e2e.cjs /tmp/capturas
 ```
 
-## Publicación (una sola vez)
+## Publicación
 
-1. **Base y archivos**: `npx wrangler d1 create portal` (copiar el `database_id` a `wrangler.jsonc`), `npx wrangler r2 bucket create portal-documentos`, `npm run db:remote`.
-2. **Email**: crear cuenta en Resend, verificar el dominio `nolivosansano.com.ar` (registros DNS que indica Resend) y `npx wrangler secret put RESEND_API_KEY`. Completar `AVISOS_EMAIL` con la casilla que recibe los avisos.
-3. **Panel del estudio**: en Cloudflare Zero Trust, agregar Microsoft Entra ID como método de ingreso y crear una aplicación de Access para `portal.nolivosansano.com.ar/estudio*`, permitida solo a los emails del estudio. Copiar el *team domain* y el *AUD* a `ACCESS_TEAM_DOMAIN` y `ACCESS_AUD`.
-4. **Dominio**: descomentar `routes` en `wrangler.jsonc` y publicar (`npm run deploy`, o conectar el repo en Workers Builds).
+Cada push a `main` se publica con **Workers Builds** de Cloudflare (comando de deploy: `npm run deploy`, que publica y aplica las migraciones de D1). En el primer deploy wrangler crea solo la base D1 `portal` y el bucket R2 `portal-documentos`.
+
+- **Email**: dominio `nolivosansano.com.ar` verificado en Resend (región sa-east-1). La clave de solo envío va como secreto `RESEND_API_KEY` del Worker. `AVISOS_EMAIL` es la casilla del estudio que recibe los avisos.
+- **Panel del estudio**: aplicación de Cloudflare Access para `portal.nolivosansano.com.ar/estudio*` con Microsoft Entra ID; copiar *team domain* y *AUD* a `ACCESS_TEAM_DOMAIN` y `ACCESS_AUD`. Mientras no esté configurado, `/estudio` responde 403.
+- **Dominio**: `portal.nolivosansano.com.ar` como dominio propio del Worker (`routes` en `wrangler.jsonc`).
 
 ## Pendiente
 
