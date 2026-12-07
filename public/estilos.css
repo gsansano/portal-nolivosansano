@@ -123,7 +123,7 @@ th{font-family:var(--display);font-weight:600;color:var(--noche);font-size:.9rem
   .nav{gap:18px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-.tarjeta label:first-child,.tarjeta>div>div>label:first-child{margin-top:0}
+.tarjeta>label:first-child,form.tarjeta>label:first-of-type,.tarjeta>div>div>label:first-child{margin-top:0}
 .linea-tiempo form .boton-link,.docs .boton-link{font-size:.85rem;color:var(--suave)}
 .linea-tiempo form .boton-link:hover,.docs .boton-link:hover{color:var(--error)}
 @media (max-width:600px){.tarjeta [style*="grid-template-columns:180px"]{grid-template-columns:1fr!important}}
