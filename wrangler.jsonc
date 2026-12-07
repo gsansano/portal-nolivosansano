@@ -21,7 +21,7 @@
     "MAIL_PROVEEDOR": "resend",
     "AVISOS_EMAIL": "estudio@nolivosansano.com",
     // Cloudflare Access protege /estudio (cuentas Microsoft 365 del estudio).
-    "ACCESS_TEAM_DOMAIN": "nolivosansano.cloudflareaccess.com",
+    "ACCESS_TEAM_DOMAIN": "rpisan.cloudflareaccess.com",
     "ACCESS_AUD": "05aa4182ec5de86f5ca43494aa1d502015f78f810a1b7beca46862dbd9870b6a"
   },
   "triggers": { "crons": ["0 7 * * *"] },
