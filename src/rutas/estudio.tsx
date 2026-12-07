@@ -20,7 +20,10 @@ const NAV = [
 
 const Panel = (c: Context<App>, titulo: string, actual: string, cuerpo: any, status: 200 | 400 = 200) =>
   c.html(
-    <Pagina titulo={titulo} nav={NAV} actual={actual} franja={`Panel del estudio · ${c.var.estudio}`}>
+    <Pagina titulo={titulo} nav={NAV} actual={actual}
+      salirEnlace={c.env.ACCESS_TEAM_DOMAIN ? `https://${c.env.ACCESS_TEAM_DOMAIN}/cdn-cgi/access/logout` : "/"}
+      franja={`Panel del estudio · ${c.var.estudio}`}
+    >
       {cuerpo}
     </Pagina>,
     status

@@ -9,10 +9,11 @@ export const Pagina: FC<{
   actual?: string;
   csrf?: string;
   salir?: string; // acción del botón "Salir"
+  salirEnlace?: string; // enlace de "Salir" (panel del estudio: cierra la sesión de Cloudflare Access)
   franja?: string;
   completo?: boolean; // contenido a todo el ancho (pantallas de acceso)
   children?: Child;
-}> = ({ titulo, nav, actual, csrf, salir, franja, completo, children }) => (
+}> = ({ titulo, nav, actual, csrf, salir, salirEnlace, franja, completo, children }) => (
   <>
     {raw('<!DOCTYPE html>')}
     <html lang="es-AR">
@@ -58,6 +59,11 @@ export const Pagina: FC<{
                       Salir
                     </button>
                   </form>
+                )}
+                {salirEnlace && (
+                  <a class="boton-link" href={salirEnlace}>
+                    Salir
+                  </a>
                 )}
               </nav>
             )}
