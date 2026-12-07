@@ -1,0 +1,7 @@
+# Copiar a .dev.vars para desarrollo local (no se sube al repo).
+ENTORNO=desarrollo
+URL_BASE=http://localhost:8787
+MAIL_PROVEEDOR=consola
+# En desarrollo, /estudio entra con este email sin Cloudflare Access.
+DEV_EMAIL_ESTUDIO=abogado@nolivosansano.com.ar
+# RESEND_API_KEY=  (secreto en producción: wrangler secret put RESEND_API_KEY)

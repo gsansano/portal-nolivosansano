@@ -1,0 +1,30 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "portal-nolivosansano",
+  "main": "src/index.tsx",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "previews": {},
+  // Archivos estáticos (CSS, logo, favicon). El resto lo atiende el Worker.
+  "assets": { "directory": "./public" },
+  // Dominio propio: se activa al publicar.
+  // "routes": [{ "pattern": "portal.nolivosansano.com.ar", "custom_domain": true }],
+  "d1_databases": [
+    { "binding": "DB", "database_name": "portal", "migrations_dir": "migrations" }
+  ],
+  "r2_buckets": [
+    { "binding": "DOCS", "bucket_name": "portal-documentos" }
+  ],
+  "vars": {
+    "ENTORNO": "produccion",
+    "URL_BASE": "https://portal.nolivosansano.com.ar",
+    "MAIL_REMITENTE": "Nolivo, Sansano & Asociados <portal@nolivosansano.com.ar>",
+    "MAIL_PROVEEDOR": "resend",
+    "AVISOS_EMAIL": "",
+    // Cloudflare Access protege /estudio (cuentas Microsoft 365 del estudio).
+    "ACCESS_TEAM_DOMAIN": "",
+    "ACCESS_AUD": ""
+  },
+  "triggers": { "crons": ["0 7 * * *"] },
+  "observability": { "enabled": true }
+}
