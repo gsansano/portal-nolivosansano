@@ -27,7 +27,7 @@ export const Pagina: FC<{
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600&family=Red+Hat+Text:wght@400;500&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
         />
         <link rel="stylesheet" href="/estilos.css" />
       </head>
@@ -38,7 +38,7 @@ export const Pagina: FC<{
         <header class="encabezado">
           <div class="contenedor">
             <a class="marca" href="/">
-              <img src="/logo.png" alt="" width="42" height="42" />
+              <img src="/logo-blanco.png" alt="" width="38" height="38" />
               <span>
                 <strong>Nolivo, Sansano &amp; Asociados</strong>
                 <small>Portal de clientes</small>
