@@ -127,3 +127,4 @@ th{font-family:var(--display);font-weight:600;color:var(--noche);font-size:.9rem
 .linea-tiempo form .boton-link,.docs .boton-link{font-size:.85rem;color:var(--suave)}
 .linea-tiempo form .boton-link:hover,.docs .boton-link:hover{color:var(--error)}
 @media (max-width:600px){.tarjeta [style*="grid-template-columns:180px"]{grid-template-columns:1fr!important}}
+.resumen .tarjeta,.grilla .tarjeta,.columnas>.tarjeta{margin-top:0}
