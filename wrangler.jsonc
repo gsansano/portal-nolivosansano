@@ -9,8 +9,7 @@
   "assets": { "directory": "./public" },
   "routes": [{ "pattern": "portal.nolivosansano.com.ar", "custom_domain": true }],
   "d1_databases": [
-    // Sin database_id: wrangler crea la base en el primer deploy.
-    { "binding": "DB", "database_name": "portal", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "portal", "database_id": "4ddc4b64-afcd-42dc-a314-c9816577a3e6", "migrations_dir": "migrations" }
   ],
   "r2_buckets": [
     { "binding": "DOCS", "bucket_name": "portal-documentos" }

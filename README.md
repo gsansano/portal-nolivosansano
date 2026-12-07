@@ -47,7 +47,7 @@ node pruebas/e2e.cjs /tmp/capturas
 
 ## Publicación
 
-Cada push a `main` se publica con **Workers Builds** de Cloudflare (comando de deploy: `npm run deploy`, que publica y aplica las migraciones de D1). En el primer deploy wrangler crea solo la base D1 `portal` y el bucket R2 `portal-documentos`.
+Cada push a `main` se publica con **Workers Builds** de Cloudflare (comando de deploy: `npm run deploy`, que publica y aplica las migraciones de D1). Usa la base D1 `portal` y el bucket R2 `portal-documentos` (privado).
 
 - **Email**: dominio `nolivosansano.com.ar` verificado en Resend (región sa-east-1). La clave de solo envío va como secreto `RESEND_API_KEY` del Worker. `AVISOS_EMAIL` es la casilla del estudio que recibe los avisos.
 - **Panel del estudio**: aplicación de Cloudflare Access para `portal.nolivosansano.com.ar/estudio*` con Microsoft Entra ID; copiar *team domain* y *AUD* a `ACCESS_TEAM_DOMAIN` y `ACCESS_AUD`. Mientras no esté configurado, `/estudio` responde 403.
