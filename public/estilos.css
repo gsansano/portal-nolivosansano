@@ -3,8 +3,8 @@
    Inter (texto) e IBM Plex Mono (datos: números, fechas, rótulos). */
 :root{
   --noche:#10243D;--noche-2:#1A3657;--noche-3:#0A182B;--azul:#2C6EA8;--azul-osc:#21578A;--azul-logo:#508EBA;--celeste:#BFD7EC;
-  --fondo:#DFE6EE;--superficie:#fff;--linea:#C9D4E0;--linea-2:#E3E9F0;
-  --texto:#16222F;--suave:#4E5E6E;--ok:#1C6E45;--alerta:#8A5200;--error:#9B2424;
+  --fondo:#0D1F35;--titulo-claro:#9CC6EA;--texto-claro:#DCE6F0;--suave-claro:#9FB3C8;--superficie:#fff;--linea:#C9D4E0;--linea-2:#E3E9F0;
+  --texto:#2B3846;--titulo-tarjeta:#21578A;--suave:#4E5E6E;--ok:#1C6E45;--alerta:#8A5200;--error:#9B2424;
   --angulo:14%;--radio:10px;--sombra:0 1px 2px rgba(10,24,43,.06),0 8px 24px rgba(10,24,43,.07);
   --titulo:"Newsreader","Iowan Old Style",Georgia,serif;
   --cuerpo:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
@@ -150,3 +150,55 @@ tbody tr:hover td{background:#F2F6FA}
 .linea-tiempo form .boton-link:hover,.docs .boton-link:hover{color:var(--error)}
 @media (max-width:600px){.tarjeta [style*="grid-template-columns:180px"]{grid-template-columns:1fr!important}}
 .resumen .tarjeta,.grilla .tarjeta,.columnas>.tarjeta{margin-top:0}
+
+/* Fondo: paisaje del Alto Valle desenfocado bajo un velo azul noche */
+body{background:var(--fondo);position:relative;isolation:isolate}
+body::before{content:"";position:fixed;inset:-60px;z-index:-2;background:url(/paisaje.svg) center 70%/cover no-repeat;filter:blur(14px) saturate(1.15)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(120% 80% at 80% 0%,rgba(44,110,168,.28),transparent 60%),linear-gradient(180deg,rgba(10,24,43,.55),rgba(10,24,43,.78))}
+.encabezado{background:rgba(16,36,61,.88);backdrop-filter:blur(8px)}
+.pie{background:rgba(7,17,31,.9)}
+
+/* Sobre el fondo oscuro: títulos celeste, texto claro */
+main{color:var(--texto-claro)}
+main h1,main h2,main h3{color:var(--titulo-claro)}
+main h1{color:#fff}
+main a{color:var(--titulo-claro)}
+main a:hover{color:#fff}
+.miga{color:var(--suave-claro)}
+.vacio{color:var(--suave-claro)}
+.linea-tiempo li{border-left-color:rgba(191,215,236,.25)}
+.linea-tiempo li::before{background:var(--azul-logo);box-shadow:0 0 0 3px #0F2440}
+.linea-tiempo li:first-child::before{background:#fff}
+.linea-tiempo time,.docs small{color:var(--suave-claro)}
+.docs li{border-bottom-color:rgba(191,215,236,.15)}
+.boton.secundario{color:#fff;border-color:rgba(191,215,236,.6)}
+.boton.secundario:hover{background:#fff;color:var(--noche);border-color:#fff}
+main .ayuda{color:var(--suave-claro)}
+main label{color:var(--texto-claro)}
+
+/* Dentro de tarjetas, tablas y mensajes: títulos azul, texto gris pizarra */
+.tarjeta,.mensaje,table{color:var(--texto)}
+.tarjeta h1,.tarjeta h2,.tarjeta h3,main .tarjeta h1{color:var(--titulo-tarjeta)}
+.acceso .tarjeta h1{color:var(--noche)}
+.tarjeta a{color:var(--azul)}
+.tarjeta a:hover{color:var(--noche)}
+.tarjeta label{color:var(--noche)}
+.tarjeta .ayuda,.tarjeta .vacio{color:var(--suave)}
+.tarjeta .boton.secundario{color:var(--noche);border-color:var(--noche)}
+.tarjeta .boton.secundario:hover{background:var(--noche);color:#fff}
+.tarjeta .linea-tiempo li{border-left-color:var(--linea)}
+.tarjeta .linea-tiempo li::before{background:var(--azul);box-shadow:0 0 0 3px #fff}
+.tarjeta .linea-tiempo li:first-child::before{background:var(--noche)}
+.tarjeta .linea-tiempo time,.tarjeta .docs small{color:var(--suave)}
+.tarjeta .docs li{border-bottom-color:var(--linea-2)}
+table a{color:var(--azul)}
+.mensaje .meta{color:var(--suave)}
+.mensaje.propio{color:#fff}
+.resumen .tarjeta{background:rgba(16,36,61,.75);border-color:rgba(191,215,236,.18);backdrop-filter:blur(6px)}
+.resumen .tarjeta::after{background:rgba(44,110,168,.25)}
+.expediente h3{color:var(--titulo-tarjeta)}
+.acceso::after{background:linear-gradient(180deg,#14304F,#0F2440)}
+main .linea-tiempo form .boton-link,main .docs .boton-link{color:var(--suave-claro)}
+main .linea-tiempo form .boton-link:hover,main .docs .boton-link:hover{color:#F0A8A8}
+.mensaje.propio{background:var(--azul);border-color:var(--azul)}
+.mensaje.propio .meta{color:#DCEAF6}
