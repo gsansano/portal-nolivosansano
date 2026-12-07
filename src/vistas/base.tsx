@@ -38,7 +38,7 @@ export const Pagina: FC<{
         </a>
         <header class="encabezado">
           <div class="contenedor">
-            <a class="marca" href="/">
+            <a class="marca" href="https://nolivosansano.com.ar/" title="Ir al sitio del estudio">
               <img src="/logo-blanco.png" alt="" width="38" height="38" />
               <span>
                 <strong>Nolivo, Sansano &amp; Asociados</strong>
