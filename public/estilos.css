@@ -202,3 +202,7 @@ main .linea-tiempo form .boton-link,main .docs .boton-link{color:var(--suave-cla
 main .linea-tiempo form .boton-link:hover,main .docs .boton-link:hover{color:#F0A8A8}
 .mensaje.propio{background:var(--azul);border-color:var(--azul)}
 .mensaje.propio .meta{color:#DCEAF6}
+/* Encabezado y pie en el mismo tono casi negro */
+.encabezado,.pie{background:#07111F;backdrop-filter:none}
+.franja{background:#0D1C30}
+.nav a[aria-current=page]{background:#14273F}
