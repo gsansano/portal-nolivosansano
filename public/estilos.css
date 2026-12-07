@@ -78,6 +78,9 @@ input[type=checkbox]{accent-color:var(--azul);width:17px;height:17px;vertical-al
 .boton.chico{padding:7px 14px;font-size:.84rem;margin-top:0}
 .boton.ancho{width:100%}
 .boton-link{background:none;border:0;padding:0;font:inherit;color:var(--azul);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.staff{margin:16px 0 0;text-align:center;font-size:.8rem}
+.staff a{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--suave);text-decoration:none;border:1px solid var(--linea-2);border-radius:999px;padding:4px 14px}
+.staff a:hover,.staff a:focus-visible{color:var(--azul);border-color:var(--azul)}
 .enlaces{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:20px;padding-top:18px;border-top:1px solid var(--linea-2);font-size:.9rem}
 
 .aviso{border-radius:8px;padding:13px 16px 13px 18px;margin:0 0 20px;border:1px solid;border-left-width:4px;background:#fff}
