@@ -78,7 +78,7 @@ const FormIngreso = (p: { error?: string; aviso?: string; email?: string }) => (
       <a href="/recuperar">Olvidé mi contraseña</a>
     </div>
     <div class="enlaces segunda">
-      <a href="/estudio" title="Acceso para los abogados del estudio">Staff</a>
+      <a href="/estudio" title="Acceso para los abogados del estudio">Ingreso miembros</a>
       <a href="mailto:estudio@nolivosansano.com?subject=Problema%20con%20el%20portal%20de%20clientes">Reportar un problema</a>
     </div>
   </Acceso>
